@@ -1,3 +1,5 @@
+![Takakura Kurumi wallpaper preview](assets/loading.jpg)
+
 # Takakura Kurumi
 
 A Blue Archive web wallpaper for Wallpaper Engine.
